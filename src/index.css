@@ -1,0 +1,373 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* STR3ET DAK'ART Design System - Urban Streetwear Aesthetic
+Colors: Black Matt + Gold Metallic + Red Accents + Concrete Gray
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Light Mode - Professional Street Style */
+    --background: 0 0% 98%;
+    --foreground: 0 0% 8%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 8%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 8%;
+
+    /* Brand Primary - Gold Metallic (refined for light mode) */
+    --primary: 45 85% 42%;
+    --primary-foreground: 0 0% 98%;
+    --primary-glow: 45 90% 52%;
+
+    /* Brand Secondary - Red Accent (refined for light mode) */
+    --secondary: 0 55% 38%;
+    --secondary-foreground: 0 0% 98%;
+
+    /* Muted - Professional Gray on Light */
+    --muted: 0 0% 94%;
+    --muted-foreground: 0 0% 35%;
+
+    /* Accent - Professional Gold */
+    --accent: 45 80% 48%;
+    --accent-foreground: 0 0% 8%;
+
+    --destructive: 0 75% 52%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 0 0% 88%;
+    --input: 0 0% 96%;
+    --ring: 45 85% 42%;
+
+    --radius: 0.5rem;
+
+    /* Custom Brand Variables - Light Mode Professional */
+    --gold-metallic: 45 85% 42%;
+    --gold-glow: 45 90% 52%;
+    --red-accent: 0 55% 38%;
+    --concrete-gray: 0 0% 90%;
+    --matt-black: 0 0% 12%;
+    
+    /* WhatsApp Integration - Street Style */
+    --whatsapp-primary: 142 70% 35%;
+    --whatsapp-hover: 142 70% 30%;
+    --whatsapp-glow: 142 70% 40%;
+    
+    /* Gradients - Light Mode Street */
+    --gradient-hero: linear-gradient(135deg, hsl(var(--matt-black)) 0%, hsl(var(--concrete-gray)) 100%);
+    --gradient-gold: linear-gradient(135deg, hsl(var(--gold-metallic)) 0%, hsl(var(--gold-glow)) 100%);
+    --gradient-whatsapp: linear-gradient(135deg, hsl(var(--whatsapp-primary)) 0%, hsl(var(--whatsapp-glow)) 100%);
+    --gradient-overlay: linear-gradient(180deg, rgba(255,255,255,0.85) 0%, rgba(255,255,255,0.6) 100%);
+    
+    /* Shadows & Effects - Light Mode */
+    --shadow-neon: 0 0 20px hsl(var(--gold-metallic) / 0.4);
+    --shadow-elevated: 0 10px 30px rgba(0,0,0,0.15);
+    --shadow-glitch: 0 0 10px hsl(var(--red-accent) / 0.4);
+    --shadow-whatsapp: 0 0 15px hsl(var(--whatsapp-glow) / 0.3);
+    
+    /* Typography */
+    --font-title: 'Anton', sans-serif;
+    --font-heading: 'Barlow Condensed', sans-serif;
+    --font-body: 'Poppins', sans-serif;
+    
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --sidebar-background: 0 0% 97%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 97%;
+    --sidebar-accent: 240 4.8% 93%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 85%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark Mode - Original Street Colors */
+    --background: 0 0% 6%;
+    --foreground: 0 0% 96%;
+
+    --card: 0 0% 8%;
+    --card-foreground: 0 0% 96%;
+
+    --popover: 0 0% 8%;
+    --popover-foreground: 0 0% 96%;
+
+    /* Brand Primary - Gold Metallic */
+    --primary: 45 100% 65%;
+    --primary-foreground: 0 0% 8%;
+    --primary-glow: 45 100% 75%;
+
+    /* Brand Secondary - Red Accent */
+    --secondary: 0 80% 55%;
+    --secondary-foreground: 0 0% 96%;
+
+    /* Muted - Concrete Gray */
+    --muted: 0 0% 20%;
+    --muted-foreground: 0 0% 75%;
+
+    /* Accent - Bright Gold */
+    --accent: 45 100% 70%;
+    --accent-foreground: 0 0% 8%;
+
+    --destructive: 0 84% 65%;
+    --destructive-foreground: 0 0% 96%;
+
+    --border: 0 0% 15%;
+    --input: 0 0% 12%;
+    --ring: 45 100% 65%;
+
+    /* Custom Brand Variables - Dark Mode */
+    --gold-metallic: 45 100% 65%;
+    --gold-glow: 45 100% 75%;
+    --red-accent: 0 80% 55%;
+    --concrete-gray: 0 0% 20%;
+    --matt-black: 0 0% 6%;
+    
+    /* WhatsApp Integration - Dark Mode */
+    --whatsapp-primary: 142 70% 45%;
+    --whatsapp-hover: 142 70% 40%;
+    --whatsapp-glow: 142 70% 50%;
+    
+    /* Gradients - Dark Mode */
+    --gradient-hero: linear-gradient(135deg, hsl(var(--matt-black)) 0%, hsl(var(--concrete-gray)) 100%);
+    --gradient-gold: linear-gradient(135deg, hsl(var(--gold-metallic)) 0%, hsl(var(--gold-glow)) 100%);
+    --gradient-whatsapp: linear-gradient(135deg, hsl(var(--whatsapp-primary)) 0%, hsl(var(--whatsapp-glow)) 100%);
+    --gradient-overlay: linear-gradient(180deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 100%);
+    
+    /* Shadows & Effects - Dark Mode */
+    --shadow-neon: 0 0 20px hsl(var(--gold-metallic) / 0.6);
+    --shadow-elevated: 0 10px 30px rgba(0,0,0,0.7);
+    --shadow-glitch: 0 0 10px hsl(var(--red-accent) / 0.8);
+    --shadow-whatsapp: 0 0 20px hsl(var(--whatsapp-glow) / 0.5);
+
+    --sidebar-background: 240 5.9% 8%;
+    --sidebar-foreground: 240 4.8% 95%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 12%;
+    --sidebar-accent-foreground: 240 4.8% 95%;
+    --sidebar-border: 240 3.7% 12%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+    font-family: var(--font-body);
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
+
+@layer components {
+  /* Glitch Effect */
+  .glitch-text {
+    position: relative;
+    animation: glitch 2s infinite;
+  }
+  
+  .glitch-text::before,
+  .glitch-text::after {
+    content: attr(data-text);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+  
+  .glitch-text::before {
+    animation: glitch-1 0.5s infinite;
+    color: hsl(var(--red-accent));
+    z-index: -1;
+  }
+  
+  .glitch-text::after {
+    animation: glitch-2 0.5s infinite;
+    color: hsl(var(--gold-metallic));
+    z-index: -2;
+  }
+  
+  /* Neon Effect */
+  .neon-glow {
+    text-shadow: 
+      0 0 5px hsl(var(--gold-metallic)),
+      0 0 10px hsl(var(--gold-metallic)),
+      0 0 15px hsl(var(--gold-metallic)),
+      0 0 20px hsl(var(--gold-metallic));
+  }
+  
+  /* Card Hover Effects */
+  .product-card {
+    transition: var(--transition-smooth);
+  }
+  
+  .product-card:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: var(--shadow-elevated);
+  }
+  
+  /* Button Variants */
+  .btn-hero {
+    background: var(--gradient-gold);
+    color: hsl(var(--matt-black));
+    font-family: var(--font-heading);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: var(--transition-smooth);
+  }
+  
+  .btn-hero:hover {
+    box-shadow: var(--shadow-neon);
+    transform: translateY(-2px);
+  }
+  
+  .btn-whatsapp {
+    background: var(--gradient-whatsapp);
+    color: white;
+    transition: var(--transition-smooth);
+    border: 1px solid hsl(var(--whatsapp-primary));
+  }
+  
+  .btn-whatsapp:hover {
+    background: hsl(var(--whatsapp-hover));
+    transform: scale(1.05);
+    box-shadow: var(--shadow-whatsapp);
+  }
+  
+  /* Street Urban Effects */
+  .street-card {
+    background: var(--gradient-hero);
+    backdrop-filter: blur(10px);
+    border: 1px solid hsl(var(--border));
+  }
+  
+  .street-glow {
+    box-shadow: 
+      0 0 10px hsl(var(--gold-metallic) / 0.3),
+      0 0 20px hsl(var(--gold-metallic) / 0.2),
+      inset 0 1px 0 hsl(var(--gold-metallic) / 0.1);
+  }
+  
+  /* Smooth Scroll */
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: hsl(var(--matt-black));
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: var(--gradient-gold);
+    border-radius: 4px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--gold-glow));
+  }
+}
+
+@layer utilities {
+  .font-title {
+    font-family: var(--font-title);
+  }
+  
+  .font-heading {
+    font-family: var(--font-heading);
+  }
+  
+  .font-body {
+    font-family: var(--font-body);
+  }
+  
+  .bg-hero {
+    background: var(--gradient-hero);
+  }
+  
+  .bg-gold {
+    background: var(--gradient-gold);
+  }
+  
+  .text-gold {
+    color: hsl(var(--gold-metallic));
+  }
+  
+  .text-red-accent {
+    color: hsl(var(--red-accent));
+  }
+  
+  .border-gold {
+    border-color: hsl(var(--gold-metallic));
+  }
+}
+
+/* Keyframes */
+@keyframes glitch {
+  0%, 100% { transform: translate(0); }
+  20% { transform: translate(-1px, 1px); }
+  40% { transform: translate(-1px, -1px); }
+  60% { transform: translate(1px, 1px); }
+  80% { transform: translate(1px, -1px); }
+}
+
+@keyframes glitch-1 {
+  0%, 100% { transform: translate(0); }
+  10% { transform: translate(-1px, -1px); }
+  20% { transform: translate(-2px, 0); }
+  30% { transform: translate(2px, 1px); }
+  40% { transform: translate(-1px, 2px); }
+  50% { transform: translate(-2px, -2px); }
+  60% { transform: translate(2px, 0); }
+  70% { transform: translate(1px, 2px); }
+  80% { transform: translate(-1px, -1px); }
+  90% { transform: translate(1px, 1px); }
+}
+
+@keyframes glitch-2 {
+  0%, 100% { transform: translate(0); }
+  10% { transform: translate(1px, 0); }
+  20% { transform: translate(-1px, 1px); }
+  30% { transform: translate(1px, 1px); }
+  40% { transform: translate(-1px, -1px); }
+  50% { transform: translate(1px, 0); }
+  60% { transform: translate(-1px, 1px); }
+  70% { transform: translate(-2px, 1px); }
+  80% { transform: translate(2px, -1px); }
+  90% { transform: translate(-1px, 0); }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.6s ease-out forwards;
+}
