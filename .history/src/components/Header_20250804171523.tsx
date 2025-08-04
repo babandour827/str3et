@@ -197,7 +197,7 @@ const Header = () => {
                     </span>
                   </Button>
                   <Button
-                    onClick={() => window.open("https://whatsapp.com/channel/0029VbANpUD8fewpjakYBp0h", "_blank")}
+                    onClick={() => window.open("https://wa.me/c/221704933820", "_blank")}
                     variant="outline"
                     className="border-gold text-gold hover:bg-gold/10 w-full px-4 py-3 rounded-lg font-heading font-semibold text-lg"
                   >

@@ -88,7 +88,7 @@ const Footer = () => {
               </li>
               <li>
                 <a 
-                  href="https://whatsapp.com/channel/0029VbANpUD8fewpjakYBp0h" 
+                  href="https://wa.me/c/221704933820" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="font-body text-muted-foreground hover:text-gold transition-colors"
